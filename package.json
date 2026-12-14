@@ -1,0 +1,25 @@
+{
+  "name": "shjarabclub-nextjs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Arabic Cultural Club of Sharjah — concept redesign, ported to Next.js (App Router, TypeScript).",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "export": "STATIC_EXPORT=1 next build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  },
+  "engines": { "node": ">=20.9" }
+}
