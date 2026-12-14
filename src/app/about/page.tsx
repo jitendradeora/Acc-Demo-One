@@ -1,7 +1,7 @@
 import { ABOUT as a } from '@/content/about';
 import { pageMetadata } from '@/lib/seo';
 import { Media } from '@/components/Media';
-import { PageHero } from '@/components/PageHero';
+import { PageHero } from '@/components/PageHero'; 
 
 export const metadata = pageMetadata({
   title: 'عن النادي',
